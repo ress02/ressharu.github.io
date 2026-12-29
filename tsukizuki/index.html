@@ -1,19 +1,139 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="サブスクリプション管理アプリ「Tsukizuki」のサポートとお問い合わせ。"><title>Tsukizuki｜サポート</title><link rel="alternate" hreflang="ja" href="https://ressharu.github.io/tsukizuki/">
-<link rel="alternate" hreflang="en" href="https://ressharu.github.io/tsukizuki/en/">
-<link rel="alternate" hreflang="es-MX" href="https://ressharu.github.io/tsukizuki/es/">
-<link rel="alternate" hreflang="hi" href="https://ressharu.github.io/tsukizuki/hi/">
-<link rel="alternate" hreflang="fr-CA" href="https://ressharu.github.io/tsukizuki/fr/"><link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png"></head><body>
-<header><nav aria-label="メインナビゲーション"><a class="brand" href="./">Tsukizuki</a><a href="privacy/">プライバシーポリシー</a><a href="en/" lang="en" hreflang="en">English</a>
-<a href="es/" lang="es-MX" hreflang="es-MX">Español</a>
-<a href="hi/" lang="hi" hreflang="hi">हिन्दी</a>
-<a href="fr/" lang="fr-CA" hreflang="fr-CA">Français</a></nav></header>
-<main><p class="label">サポート</p><h1>毎月の支払いを、<br>ひとつの場所に。</h1><p class="lead">「Tsukizuki」は、料金・次の更新日・無料体験の終了日をまとめる、iPhone向けのサブスクリプション管理アプリです。</p>
-<h2>使い方とよくある質問</h2>
-<details open><summary>サブスクリプションを登録するには？</summary><p>一覧画面の追加ボタンからサービス名、料金、通貨、請求周期、更新日を入力します。スクリーンショットからの読み取りにも対応しています。読み取った内容は、保存前に確認・修正してください。</p></details>
-<details><summary>登録・削除すると、実際の契約も変わりますか？</summary><p>Tsukizukiは契約情報を記録するアプリです。アプリ内の登録・解約済みへの変更・削除で、実際の契約や支払いは変わりません。契約の解約は、契約先またはAppleのサブスクリプション管理画面で行ってください。</p></details>
-<details><summary>通知が届かないときは？</summary><p>各サブスクリプションの通知設定と、iPhoneの「設定」→「通知」でTsukizukiの通知許可を確認してください。集中モードや通知の要約によって、通知が遅れたり表示されなかったりすることがあります。</p></details>
-<details><summary>データはどこに保存されますか？</summary><p>登録内容は端末に保存されます。iCloudが利用できる場合は、ご自身のiCloudプライベートデータベースを通じて同期します。開発者が登録内容を閲覧する機能はありません。詳しくは<a href="privacy/">プライバシーポリシー</a>をご確認ください。</p></details>
-<details><summary>合計額と実際の請求額が違うときは？</summary><p>月額・年額への換算と外貨換算は目安です。支払い周期、為替レート、手数料、契約先の請求条件によって実際の請求額とは異なります。オフライン時は最後に取得した為替レートを使います。</p></details>
-<h2>お問い合わせ</h2><p>不具合、使い方、ご意見、プライバシーに関するお問い合わせは、次のメールアドレスで受け付けています。</p><p class="note contact"><a href="mailto:haruki.watanabe02@gmail.com">haruki.watanabe02@gmail.com</a></p><p>不具合の際は、アプリのバージョン、iOSのバージョン、再現する操作をお知らせください。パスワードやカード情報は送らないでください。画像を添付する場合は、不要な個人情報を隠してください。</p>
-</main><footer>運営：Haruki Watanabe<br><a href="privacy/">プライバシーポリシー</a></footer></body></html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tsukizuki（つきづき）｜サブスク管理・解約忘れ防止</title>
+  <meta name="description" content="サブスク代を月額・年額で確認。設定画面のスクショから一括登録でき、請求日や無料体験の終了前に通知します。iPhone・iPad向けの買い切りアプリ。広告・追加課金なし。">
+  <meta name="theme-color" content="#f8f8ff">
+  <meta name="apple-itunes-app" content="app-id=6826571247">
+  <link rel="canonical" href="https://ressharu.github.io/tsukizuki/">
+  <link rel="alternate" hreflang="ja" href="https://ressharu.github.io/tsukizuki/">
+  <link rel="alternate" hreflang="en" href="https://ressharu.github.io/tsukizuki/en/">
+  <link rel="alternate" hreflang="es-MX" href="https://ressharu.github.io/tsukizuki/es/">
+  <link rel="alternate" hreflang="hi" href="https://ressharu.github.io/tsukizuki/hi/">
+  <link rel="alternate" hreflang="fr-CA" href="https://ressharu.github.io/tsukizuki/fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://ressharu.github.io/tsukizuki/">
+  <meta property="og:title" content="Tsukizuki｜サブスク代、月にいくら？">
+  <meta property="og:description" content="スクショで一括登録。月額も年額もひと目で確認。無料体験の終了前に通知します。">
+  <meta property="og:image" content="https://ressharu.github.io/tsukizuki/images/share.png">
+  <meta property="og:image:alt" content="Tsukizukiのサブスク管理画面と月額合計の表示例">
+  <link rel="stylesheet" href="landing.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+</head>
+<body>
+  <header class="wrap">
+    <a href="./" class="brand"><img width="42" height="42" src="favicon.png" alt="">Tsukizuki</a>
+    <nav aria-label="メインナビゲーション">
+      <a href="#features">機能</a><a href="#faq">よくある質問</a><a href="#support">お問い合わせ</a>
+    </nav>
+    <a class="top-link" href="https://apps.apple.com/jp/app/id6826571247">App Storeで見る</a>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="intro">
+        <p class="eyebrow">iPhone・iPadのサブスク管理アプリ</p>
+        <h1 id="headline">サブスク代、<br><span>月にいくら？</span></h1>
+        <p class="lead">スクショでまとめて登録。<br>毎月の支払いと次の請求日がひと目でわかり、<br class="wide">無料体験が終わる前に通知が届きます。</p>
+        <div class="purchase">
+          <a class="store" href="https://apps.apple.com/jp/app/id6826571247">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14l1.4 12.2A1.6 1.6 0 0 1 18.8 21H5.2a1.6 1.6 0 0 1-1.6-1.8Z"/><path d="M8.5 9V6a3.5 3.5 0 1 1 7 0v3"/></svg>
+            App Storeで見る
+          </a>
+          <p><strong>¥200</strong> 買い切り<span>広告・追加課金なし</span></p>
+        </div>
+      </div>
+      <div class="demo">
+        <fieldset>
+          <legend class="sr">アプリ画面の表示例を切り替える</legend>
+          <input class="sr" type="radio" name="total" id="monthly" checked>
+          <input class="sr" type="radio" name="total" id="yearly">
+          <div class="sky">
+            <div class="phone">
+              <div class="display">
+                <div class="status" aria-hidden="true">9:41<i></i>
+                  <svg viewBox="0 0 68 14" fill="currentColor">
+                    <path d="M0 12V9h3v3zm4.5 0V7h3v5zM9 12V4h3v8zm4.5 0V1h3v11z"/>
+                    <path d="M21 4a13 13 0 0 1 18 0l-2 2a10 10 0 0 0-14 0zm3 3a8 8 0 0 1 12 0l-2 2a5.6 5.6 0 0 0-8 0zm3 3a4 4 0 0 1 6 0l-3 3z"/>
+                    <rect x="43" y="2" width="22" height="10" rx="3" fill="none" stroke="currentColor"/><rect x="44.5" y="3.5" width="19" height="7" rx="1.5"/><rect x="66" y="5" width="1.6" height="4" rx=".8"/>
+                  </svg>
+                </div>
+                <img class="monthly" src="images/monthly.webp" width="804" height="1635" fetchpriority="high" alt="月額合計4,840円。無料体験終了後は6,320円で、月1,480円増える例。">
+                <img class="yearly" src="images/yearly.webp" width="804" height="1635" alt="年額合計58,080円。無料体験終了後は75,840円で、年17,760円増える例。">
+              </div>
+            </div>
+          </div>
+          <div class="switch"><label for="monthly">月額</label><label for="yearly">年額</label></div>
+          <p class="caption">画面のサービス名・料金は入力例です</p>
+        </fieldset>
+      </div>
+    </section>
+    <section id="features" class="wrap section" aria-labelledby="features-heading">
+      <h2 id="features-heading">登録から、見直しまで。</h2>
+      <div class="features">
+        <article>
+          <h3>スクショで一括登録</h3>
+          <p>「設定」のサブスクリプション画面を撮影。読み取ったサービス名、料金、更新日を確認して、必要なものだけ追加できます。</p>
+          <div class="detail"><img loading="lazy" src="images/import.webp" width="810" height="799" alt="読み取った複数の契約にチェックを入れて選ぶ画面"></div>
+        </article>
+        <article>
+          <h3>無料体験の終了前に通知</h3>
+          <p>たとえば終了3日前の朝9時に。契約ごとに通知のタイミングを設定して、有料に切り替わる前に続けるか考えられます。</p>
+          <div class="detail"><img loading="lazy" src="images/reminder.webp" width="810" height="835" alt="無料体験の終了日と、3日前の朝9時に通知する設定"></div>
+        </article>
+        <article>
+          <h3>気になる契約を絞り込み</h3>
+          <p>仕事用のサービスを確認したいときは、バッジで分類。「無料体験中のみ」を選ぶと、これから有料になる契約をまとめて見直せます。</p>
+          <div class="detail"><img loading="lazy" src="images/filter.webp" width="790" height="891" alt="絞り込み画面で無料体験中のみをオンにした例"></div>
+        </article>
+      </div>
+      <aside class="privacy">
+        <svg width="32" height="36" viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M16 2 29 7v10q0 10-13 17Q3 27 3 17V7Z"/><path d="m10 18 4 4 8-9"/></svg>
+        <div><h3>画像は端末内で読み取り</h3>
+          <p>アプリ専用の会員登録は不要です。選んだ画像は外部に送信せず、登録した内容はご自身のiCloudで同期できます。</p>
+        </div>
+        <a href="privacy/">プライバシーポリシー</a>
+      </aside>
+    </section>
+    <section class="support section" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap faq">
+        <h2 id="faq-heading">よくある質問</h2>
+        <div>
+          <details><summary>購入後に月額料金はかかりますか？</summary><p>Tsukizukiは買い切りです。広告やアプリ内課金はありません。登録した各サービスの利用料金は、引き続き各契約先から請求されます。</p></details>
+          <details><summary>スクショがなくても登録できますか？</summary><p>はい。一覧の「＋」から、サービス名、料金、通貨、請求周期、更新日を手入力できます。スクショを使う場合は、「設定」で自分の名前をタップし、「サブスクリプション」を開いて撮影します。読み取った内容は保存前に確認・修正してください。</p></details>
+          <details><summary>登録や削除で、実際の契約も変わりますか？</summary><p>いいえ。アプリ内の登録、解約済みへの変更、削除で実際の契約や支払いは変わりません。解約は契約先またはAppleのサブスクリプション管理画面で行ってください。</p></details>
+          <details><summary>通知が届かないときは？</summary><p>契約ごとの通知設定と、端末の「設定」の「通知」でTsukizukiの通知許可を確認してください。集中モードや通知の要約によって、通知が遅れたり表示されなかったりすることがあります。</p></details>
+          <details><summary>登録したデータはどこに保存されますか？</summary><p>登録内容は端末に保存され、iCloudが利用できる場合はご自身のiCloudプライベートデータベースを通じて同期します。開発者が登録内容を閲覧する機能はありません。詳しくは<a href="privacy/">プライバシーポリシー</a>をご確認ください。</p></details>
+          <details><summary>合計額と実際の請求額が違うのはなぜですか？</summary><p>月額・年額への換算と外貨換算は目安です。支払い周期、為替レート、手数料、契約先の請求条件によって実際の請求額とは異なります。オフライン時は最後に取得した為替レートを使います。</p></details>
+        </div>
+      </div>
+      <div class="wrap contact" id="support">
+        <h2>お問い合わせ</h2>
+        <div><a href="mailto:haruki.watanabe02@gmail.com">haruki.watanabe02@gmail.com</a>
+          <p>使い方、ご意見、プライバシーに関するご質問を受け付けています。不具合の際は、アプリとOSのバージョン、再現する操作をお知らせください。</p>
+          <p>パスワードやカード情報は送らず、画像を添付する場合は個人情報を隠してください。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="end"><a href="./" class="brand"><img width="42" height="42" src="favicon.png" alt="">Tsukizuki</a>
+        <a class="top-link" href="https://apps.apple.com/jp/app/id6826571247">App Storeで見る</a></div>
+      <div class="links">
+        <small>運営　Haruki Watanabe</small>
+        <a href="privacy/">プライバシーポリシー</a>
+        <nav aria-label="ほかの言語のサポート">
+          <a href="en/" lang="en" hreflang="en">English</a>
+          <a href="es/" lang="es-MX" hreflang="es-MX">Español</a>
+          <a href="hi/" lang="hi" hreflang="hi">हिन्दी</a>
+          <a href="fr/" lang="fr-CA" hreflang="fr-CA">Français</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

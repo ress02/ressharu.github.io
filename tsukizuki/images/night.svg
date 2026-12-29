@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 670" fill="none">
+  <defs>
+    <linearGradient id="dusk" x1="0.25" y1="0" x2="0.64" y2="1">
+      <stop stop-color="#1e2759"/><stop offset=".48" stop-color="#414c96"/>
+      <stop offset=".8" stop-color="#968de0"/><stop offset="1" stop-color="#f0c7dd"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#ffde98" stop-opacity=".34"/><stop offset="1" stop-color="#ffd780" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1=".15" y1=".15" x2=".85" y2=".9">
+      <stop stop-color="#fff8cf"/><stop offset=".55" stop-color="#ffde80"/><stop offset="1" stop-color="#ffb64d"/>
+    </linearGradient>
+    <linearGradient id="cloud" x2=".15" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#e3e4ff"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="360" cy="334" r="283"/></clipPath>
+    <path id="light" d="M0-20Q2-2 16 0Q2 2 0 20Q-2 2-16 0Q-2-2 0-20"/>
+    <g id="dust" fill="white">
+      <circle r="1.6"/><circle cx="34" cy="-40" r="1.1"/><circle cx="-12" cy="31" r="2"/>
+      <circle cx="47" cy="17" r="1.6"/><circle cx="-37" cy="-22" r="1.3"/><circle cx="11" cy="76" r="1.4"/>
+      <circle cx="-25" cy="62" r=".9"/><circle cx="27" cy="51" r="1.6"/><circle cx="-38" cy="57" r="1.7"/>
+    </g>
+    <ellipse id="ring" cx="360" cy="335" rx="357" ry="137" transform="rotate(-29 360 335)"/>
+  </defs>
+  <circle cx="360" cy="334" r="310" stroke="#c9caed" stroke-dasharray="2 9" stroke-width="2"/>
+  <g clip-path="url(#disc)">
+    <circle cx="360" cy="334" r="283" fill="url(#dusk)"/>
+    <circle cx="164" cy="206" r="124" fill="url(#aura)"/>
+    <g opacity=".66">
+      <use href="#dust" x="109" y="275"/><use href="#dust" x="157" y="355"/>
+      <use href="#dust" x="213" y="117"/><use href="#dust" x="223" y="232"/>
+      <use href="#dust" x="518" y="124"/><use href="#dust" x="589" y="235"/>
+      <use href="#dust" x="546" y="315"/><use href="#dust" x="108" y="430"/>
+      <use href="#dust" x="602" y="381"/>
+    </g>
+    <path d="M65 402Q113 371 160 410T290 424L545 435Q620 380 678 393V660H65Z" fill="#a39de9"/>
+    <path d="M40 422Q95 393 201 461T436 468Q580 418 688 463V660H40Z" fill="#c8beef"/>
+    <path d="M42 493Q152 457 294 530T537 489Q588 455 669 496V660H42Z" fill="#f6d8dd" opacity=".72"/>
+    <path d="M194 154a57 57 0 1 0 25 95 61 61 0 0 1-25-95Z" fill="url(#gold)" transform="translate(-5 6) rotate(-12 167 210)"/>
+    <use href="#ring" stroke="#fff" stroke-opacity=".52" stroke-width="1.4"/>
+    <g fill="#ffe79f">
+      <use href="#light" transform="translate(203 184) scale(.64)"/>
+      <use href="#light" transform="translate(126 306) scale(.51)"/>
+      <use href="#light" transform="translate(551 314) scale(1.15)"/>
+      <use href="#light" transform="translate(578 285) scale(.42)"/>
+      <use href="#light" transform="translate(574 191) scale(.59)"/>
+    </g>
+    <g fill="#fff">
+      <use href="#light" transform="translate(190 316) scale(.65)"/>
+      <use href="#light" transform="translate(530 212) scale(.62)"/>
+      <use href="#light" transform="translate(599 345) scale(.4)"/>
+    </g>
+  </g>
+  <path d="M126 494C-41 559 56 409 81 377M595 173C756 112 663 258 641 286" stroke="#abb1e0" stroke-width="1.5"/>
+  <path d="M63 447c-28 0-26-33 2-34 7-31 47-38 68-13 20-13 47-6 52 17 32-3 34 30 8 30Z" fill="url(#cloud)"/>
+  <path d="M532 485c-19 0-18-22 0-23 10-24 35-20 43-5 18-34 60-26 68 3 20-3 30 25 5 25Z" fill="url(#cloud)"/>
+  <circle cx="657" cy="161" r="13" fill="url(#gold)"/>
+  <circle cx="90" cy="505" r="9" fill="#a29fe6"/>
+  <use href="#light" fill="#efb24c" transform="translate(591 85) scale(1.2)"/>
+  <use href="#light" fill="#9388de" transform="translate(620 108) scale(.56)"/>
+  <use href="#light" fill="#efb24c" transform="translate(172 595) scale(.82)"/>
+</svg>
