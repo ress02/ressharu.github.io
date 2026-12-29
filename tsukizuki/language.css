@@ -1,0 +1,77 @@
+.language-picker {
+  position: relative;
+  flex: none;
+  z-index: 2;
+  padding: 0;
+  border: 0;
+  font-size: .9375rem;
+  line-height: 1.4;
+}
+.language-picker summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 8px;
+  border-radius: 12px;
+  list-style: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+.language-picker summary::-webkit-details-marker { display: none }
+.language-picker summary::before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  background: currentColor;
+  mask: url("images/globe.svg") center / contain no-repeat;
+}
+.language-picker summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  margin: -3px 2px 0;
+  border: solid currentColor;
+  border-width: 0 1.6px 1.6px 0;
+  transform: rotate(45deg);
+}
+.language-picker[open] summary::after { transform: translateY(3px) rotate(225deg) }
+.language-list {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: min(12rem, 88vw);
+  max-height: min(65vh, 22rem);
+  overflow: auto;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid #dcdfee;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px #19244a21, 0 2px 6px #19244a0c;
+}
+.language-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 10px;
+}
+.language-picker :focus-visible { outline: 2px solid currentColor; outline-offset: -2px }
+.language-picker summary:hover, .language-picker[open] summary,
+.language-list a:hover, .language-list a:focus-visible { background: #8188b21c }
+.language-list [aria-current] { background: #efedff; color: #493fa2; font-weight: 650 }
+.language-list [aria-current]::after {
+  content: "";
+  width: 5px;
+  height: 10px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+@media (prefers-color-scheme: dark) {
+  header:not(.wrap) .language-list { background: #1c3027; border-color: #405748 }
+  header:not(.wrap) .language-list [aria-current] { background: #294537; color: #adf3cb }
+}

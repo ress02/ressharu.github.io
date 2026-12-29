@@ -18,7 +18,7 @@ a { color: var(--accent); text-underline-offset: .25em }
 :focus-visible, .demo input:focus-visible ~ .switch { outline: 3px solid #9364f1; outline-offset: 5px }
 .sr { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; margin: -1px }
 header, nav, .brand, .end, .links, .purchase, .privacy { display: flex; align-items: center }
-header { padding-block: 27px; gap: clamp(24px, 4vw, 60px) }
+header { padding-block: 27px; gap: clamp(16px, 2.3vw, 32px) }
 header nav { margin-left: auto; gap: clamp(18px, 3vw, 42px) }
 nav a, .top-link, .brand, .store { text-decoration: none; color: inherit }
 nav a, .top-link, .eyebrow, .purchase p, .privacy a { font-size: .9375rem; font-weight: 600 }
@@ -80,14 +80,14 @@ article:last-child .detail { background: #e4e4e9 }
 .support { background: #f5f6fd }
 .faq, .contact { display: grid; grid-template-columns: 33% minmax(0, 1fr); gap: 20px }
 .faq h2, .contact h2 { font-size: clamp(1.5rem, 2.65vw, 2rem) }
-details { border-bottom: 1px solid var(--line) }
-details:first-child { border-top: 1px solid var(--line) }
-summary { cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 650; padding-block: 22px; list-style: none }
-summary::-webkit-details-marker { display: none }
-summary::after { content: "+"; color: var(--accent); font: 400 1.6rem/1 sans-serif }
-details[open] summary::after { content: "−" }
-details p { padding: 0 2em 24px 0 }
-details[open] p { margin-top: 0 }
+.faq details { border-bottom: 1px solid var(--line) }
+.faq details:first-child { border-top: 1px solid var(--line) }
+.faq summary { cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-weight: 650; padding-block: 22px; list-style: none }
+.faq summary::-webkit-details-marker { display: none }
+.faq summary::after { content: "+"; color: var(--accent); font: 400 1.6rem/1 sans-serif }
+.faq details[open] summary::after { content: "−" }
+.faq details p { padding: 0 2em 24px 0 }
+.faq details[open] p { margin-top: 0 }
 .contact { padding-top: 68px }
 .contact a { font-size: 1.125rem; font-weight: 600; overflow-wrap: anywhere }
 footer { background: #182349; color: #fff; padding-block: 48px 36px }
@@ -95,8 +95,9 @@ footer { background: #182349; color: #fff; padding-block: 48px 36px }
 footer .top-link:hover { background: white; color: var(--ink) }
 .links { margin-top: 35px; flex-wrap: wrap; gap: 14px 24px; padding-top: 24px; border-top: 1px solid #ffffff36 }
 .links, .links a, .links small { color: #dfe4ff; font-size: .875rem }
-.links nav { margin-left: auto; gap: 24px; flex-wrap: wrap }
 @media (max-width: 1050px) {
+  header nav { gap: 18px }
+  header .top-link { padding-inline: 16px }
   .hero { grid-template-columns: 1fr 1fr }
   .intro { padding-bottom: 20px }
   .phone { width: 49% }
@@ -108,6 +109,7 @@ footer .top-link:hover { background: white; color: var(--ink) }
 }
 @media (max-width: 850px) {
   header { flex-wrap: wrap; gap: 16px; justify-content: space-between }
+  header .top-link { margin-left: auto }
   header nav { order: 1; width: 100%; justify-content: center; gap: 30px }
   .hero { display: block; text-align: center; padding-top: 20px }
   .intro { padding: 0 }
@@ -127,11 +129,10 @@ footer .top-link:hover { background: white; color: var(--ink) }
   .privacy { flex-wrap: wrap; margin-inline: auto; max-width: 530px; padding: 0; gap: 12px }
   .privacy a { margin-left: 0 }
   .faq, .contact { grid-template-columns: minmax(0, 1fr); gap: 26px }
-  .links nav { width: 100%; margin: 0 }
 }
 @media (max-width: 540px) {
   .wrap { width: calc(100% - 36px) }
-  header { padding-block: 18px }
+  header { padding-block: 18px; column-gap: 8px }
   .brand { font-size: 1.22rem; gap: 8px }
   .brand img { width: 34px; height: 34px }
   .top-link { padding: 12px 16px; font-size: .875rem }
@@ -146,7 +147,10 @@ footer .top-link:hover { background: white; color: var(--ink) }
   .sky::before { inset: 0 -18px }
   .features { margin-top: 28px }
   .end { flex-wrap: wrap; gap: 20px }
-  .links nav { gap: 12px 18px }
+  header .top-link { font-size: .8125rem; padding-inline: 12px }
+}
+@media (max-width: 440px) {
+  header .top-link { display: none }
 }
 @media (max-width: 375px) {
   .wide { display: none }
