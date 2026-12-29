@@ -62,7 +62,23 @@ fieldset { padding: 0; border: 0; min-width: 0; text-align: center }
 .caption { margin-top: 9px; font-size: .8125rem; color: #646b85 }
 .section { padding-block: clamp(62px, 7vw, 100px) }
 h2 { font-size: clamp(1.7rem, 3.3vw, 2.625rem); line-height: 1.45; letter-spacing: -.035em; font-feature-settings: "palt" }
-#features { border-top: 1px solid var(--line) }
+#howto, #features { border-top: 1px solid var(--line) }
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4%; margin: 42px 0 0; padding: 0; list-style: none; counter-reset: step }
+.steps li { display: flex; flex-direction: column; counter-increment: step }
+.steps h3 { display: flex; align-items: center; gap: 10px }
+.steps h3::before { content: counter(step); flex: none; width: 2.1em; line-height: 2.1; text-align: center; border-radius: 50%; font-size: 1.0625rem; background: var(--accent); color: white }
+.steps p { color: var(--muted); margin: 16px 0 24px }
+.step-image { margin-top: auto; width: 100%; aspect-ratio: 810 / 799; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; box-shadow: 0 8px 25px #1b24550d; background: white }
+.step-image img { width: 100% }
+.example { width: 100%; height: 100%; background: #f2f2f7; display: grid; align-content: center; padding: 7%; container-type: inline-size }
+.example strong { font-size: 6.3cqi; margin-bottom: 6%; text-align: center }
+.example div { display: flex; align-items: center; gap: 4%; padding: 7% 5%; font-size: 5.3cqi; background: #fff; font-weight: 600 }
+.example div:first-of-type { border-radius: 14px 14px 0 0; border-bottom: 1px solid var(--line) }
+.example div:last-of-type { border-radius: 0 0 14px 14px }
+.example svg { width: 14%; background: #8555cf; border-radius: 26%; fill: white }
+.example div + div svg { background: #327bc7 }
+.example b { margin-left: auto }
+.example small { text-align: center; font-size: max(.75rem, 4.2cqi); margin-top: 7%; color: var(--muted) }
 .features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 40px }
 article { padding: 34px 8% 0; background: #eeecff; border-radius: 25px; overflow: hidden; display: flex; flex-direction: column }
 article:nth-child(2) { background: #e7f3ff }
@@ -72,6 +88,7 @@ article p, .privacy p, .support p { color: #404c69; margin-top: .75rem }
 article p { margin-bottom: 28px }
 .detail { margin-top: auto; overflow: hidden; aspect-ratio: .9; background: #f2f2f7; border: 5px solid #ffffffcf; border-bottom: 0; border-radius: 20px 20px 0 0; box-shadow: 0 0 30px #2d31571a }
 .detail img { width: 100% }
+article:first-child .detail img { height: 100%; object-fit: contain; object-position: top }
 article:last-child .detail { background: #e4e4e9 }
 .privacy { gap: 24px; margin-top: 52px; padding-inline: 1.5% }
 .privacy svg { color: var(--accent); flex: none }
@@ -102,8 +119,6 @@ footer .top-link:hover { background: white; color: var(--ink) }
   .intro { padding-bottom: 20px }
   .phone { width: 49% }
   .features { gap: 15px }
-  .wide { display: none }
-  .lead { max-width: 24em }
   .store { padding: 18px 22px; font-size: 1rem }
   .purchase { gap: 16px }
 }
@@ -117,13 +132,13 @@ footer .top-link:hover { background: white; color: var(--ink) }
   .eyebrow, .purchase { justify-content: center }
   .eyebrow::before { display: none }
   .purchase { margin-top: 24px; text-align: left }
-  .lead { margin: auto; max-width: none }
-  .wide { display: initial }
   .demo { max-width: 520px; margin: 50px auto 0 }
   .phone { width: 54%; padding: 1.7% }
   .sky::before { inset: 0 -6% }
   .features { grid-template-columns: 1fr; gap: 20px; max-width: 530px; margin-inline: auto }
-  #features h2 { text-align: center }
+  #howto h2, #features h2 { text-align: center; text-wrap: balance }
+  .steps { grid-template-columns: 1fr; gap: 44px; max-width: 530px; margin: 32px auto 0 }
+  .step-image { width: min(100%, 315px); margin-inline: auto }
   article { padding-inline: 8% }
   .detail { width: min(100%, 330px); margin-inline: auto }
   .privacy { flex-wrap: wrap; margin-inline: auto; max-width: 530px; padding: 0; gap: 12px }
@@ -153,7 +168,7 @@ footer .top-link:hover { background: white; color: var(--ink) }
   header .top-link { display: none }
 }
 @media (max-width: 375px) {
-  .wide { display: none }
+  .lead { font-size: .9375rem }
   .purchase { flex-direction: column; text-align: center }
   .purchase span { display: inline; margin-left: 10px }
   .top-link { font-size: .8125rem; padding-inline: 12px }
